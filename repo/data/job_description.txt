@@ -1,0 +1,23 @@
+Role: Senior Full Stack Developer (Java + AI Integration)
+
+We are hiring a Senior Full Stack Developer to join our product engineering team.
+The ideal candidate has strong hands-on experience building and shipping production
+web applications, and is comfortable working across the stack.
+
+Must have:
+- 3+ years building backend services with Java / Spring Boot
+- Strong frontend experience with React.js
+- Experience with relational databases (MySQL/PostgreSQL) and REST API design
+- Git-based collaborative workflow, code review discipline
+
+Good to have:
+- Experience integrating LLM/AI APIs (OpenAI, Groq, Gemini, Ollama) into product features
+- Familiarity with vector databases / semantic search / RAG pipelines
+- Docker and cloud deployment experience (Render, AWS, Azure)
+- Demonstrated open-source or personal project activity (active GitHub, technical blog,
+  hackathon participation)
+
+We care less about keyword-matching a resume and more about signal: consistent shipping
+history, depth on the projects a candidate actually built, quality of communication in
+their public work (READMEs, commit messages, community engagement), and evidence they
+learn fast. We are looking for someone who can own a feature end-to-end.
